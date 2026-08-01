@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Large Datasets & Compressed Archives (Ignored due to GitHub size limits)
+*.zip
+*.tar.gz
+*.7z
+dataset/
+*.csv
+
+# Model Checkpoints & Data Pickles
+*.pkl
+*.joblib
+*.h5
+*.onnx
