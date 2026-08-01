@@ -4,6 +4,7 @@
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.2%2B-orange.svg)
 ![Lifelines](https://img.shields.io/badge/Lifelines-Survival%20Analysis-green.svg)
 ![Domain](https://img.shields.io/badge/Domain-Healthcare%20%26%20Oncology-brightgreen.svg)
+![Institution](https://img.shields.io/badge/Institution-Boston%20Institute%20of%20Analytics-red.svg)
 ![License](https://img.shields.io/badge/License-MIT-purple.svg)
 
 An end-to-end Healthcare Data Science project integrating **Survival Analysis** (Kaplan-Meier Estimators & Cox Proportional Hazards) and **Supervised Machine Learning Classification** to predict long-term overall survival and assess breast cancer patient mortality risk profiles based on clinical, genomic, and demographic biomarkers.
@@ -85,9 +86,9 @@ jupyter notebook breast_cancer_risk_prediction.ipynb
 
 ---
 
-## 🎓 Academic Context
+## 🎓 Program Context
 
-Developed as part of the **MSc Artificial Intelligence** capstone coursework at the **University of Surrey**.
+Developed as a capstone project for the **Data Science and Artificial Intelligence** program at the **Boston Institute of Analytics (BIA)**.
 
 ---
 
