@@ -25,10 +25,7 @@ breast-cancer-risk-prediction/
 ├── README.md                           # Comprehensive project documentation
 ├── requirements.txt                    # Python environment specifications
 ├── .gitignore                          # Excludes raw datasets, checkpoints, & OS caches
-├── breast_cancer_risk_prediction.ipynb # Complete Jupyter Notebook (EDA, Survival, & ML)
-└── docs/                               # Project presentation & capstone slides
-    ├── Breast_Cancer_Capstone_Presentation.key
-    └── Breast_Cancer_Capstone_TemplateBased.pptx
+└── breast_cancer_risk_prediction.ipynb # Complete Jupyter Notebook (EDA, Survival, & ML)
 ```
 
 ---
